@@ -1,0 +1,25 @@
+body
+{
+    background-size: cover;
+    background-position: center;
+}
+.heading
+{
+    font-size: 23px;
+    font-weight: bold;
+    width: 100%;
+    margin: 0px;
+}
+a:link, a:visited, a:hover, a:active {
+  font-size: 25px;
+  font-weight: bold;
+  font-style: italic;
+  background-color: rgb(255, 255, 255);
+  color: black;
+  padding: 14px 45px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-color: white;
+}
